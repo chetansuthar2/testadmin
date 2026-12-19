@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+/* Leaflet map container defaults */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
